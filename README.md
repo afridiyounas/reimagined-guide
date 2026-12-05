@@ -1,2 +1,6 @@
-# reimagined-guide
-This is a small and simple python code for biggners with the helps of this we can make any number tables
+
+fnum=int(input("ENTER A DIGHT : "))
+i = 1
+while i<=20 :
+    print(fnum, '*' ,i, '=' ,fnum*i)
+    i += 1
